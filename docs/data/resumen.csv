@@ -48,3 +48,52 @@ fecha,dia_semana,super,categoria,productos,en_oferta,pct_oferta,dscto_prom,con_t
 2026-12-09,Miércoles,Tottus,Panadería,85,2,2.4,20.0,0,0.0,4,6,
 2026-12-09,Miércoles,Tottus,Snacks y Dulces,1773,293,16.5,18.0,3,24.6,61,352,
 2026-12-09,Miércoles,Tottus,Todas,15234,3386,22.2,15.6,507,20.2,593,4274,
+2026-12-10,Jueves,Metro,Abarrotes,2963,544,18.4,16.5,0,0.0,0,544,128
+2026-12-10,Jueves,Metro,Bebidas,674,134,19.9,22.5,0,0.0,0,134,33
+2026-12-10,Jueves,Metro,Bebés,599,179,29.9,27.8,0,0.0,0,179,13
+2026-12-10,Jueves,Metro,"Carnes, Aves y Pescados",570,70,12.3,12.4,0,0.0,0,70,13
+2026-12-10,Jueves,Metro,Comidas Preparadas,198,24,12.1,12.4,0,0.0,0,24,1
+2026-12-10,Jueves,Metro,Congelados,327,76,23.2,17.6,0,0.0,0,76,16
+2026-12-10,Jueves,Metro,Cuidado Personal,2184,838,38.4,15.4,0,0.0,0,838,99
+2026-12-10,Jueves,Metro,Desayunos,1209,291,24.1,18.0,0,0.0,0,291,96
+2026-12-10,Jueves,Metro,Embutidos y Quesos,448,100,22.3,20.8,0,0.0,0,100,6
+2026-12-10,Jueves,Metro,Frutas y Verduras,567,74,13.1,20.9,0,0.0,0,74,25
+2026-12-10,Jueves,Metro,Licores,1349,611,45.3,16.9,0,0.0,0,611,6
+2026-12-10,Jueves,Metro,Limpieza,1188,240,20.2,17.2,0,0.0,0,240,44
+2026-12-10,Jueves,Metro,Lácteos y Huevos,836,228,27.3,13.7,0,0.0,0,228,32
+2026-12-10,Jueves,Metro,Mascotas,969,543,56.0,28.0,0,0.0,0,543,1
+2026-12-10,Jueves,Metro,Panadería,482,58,12.0,12.0,0,0.0,0,58,1
+2026-12-10,Jueves,Metro,Todas,14563,4010,27.5,18.6,0,0.0,0,4010,514
+2026-12-10,Jueves,Plaza Vea,Abarrotes,2269,645,28.4,15.7,26,15.4,0,656,10
+2026-12-10,Jueves,Plaza Vea,Bebidas,382,115,30.1,10.6,4,11.4,0,117,5
+2026-12-10,Jueves,Plaza Vea,Bebés,838,490,58.5,24.8,85,39.9,0,493,139
+2026-12-10,Jueves,Plaza Vea,"Carnes, Aves y Pescados",270,45,16.7,10.0,20,31.5,0,51,10
+2026-12-10,Jueves,Plaza Vea,Comidas Preparadas,134,14,10.4,15.0,9,12.9,0,22,1
+2026-12-10,Jueves,Plaza Vea,Congelados,230,74,32.2,18.6,3,25.7,0,74,1
+2026-12-10,Jueves,Plaza Vea,Cuidado Personal,1818,615,33.8,13.3,7,14.5,0,615,2
+2026-12-10,Jueves,Plaza Vea,Desayunos,766,284,37.1,16.2,0,0.0,0,284,1
+2026-12-10,Jueves,Plaza Vea,Embutidos y Quesos,467,183,39.2,19.7,4,5.5,0,186,11
+2026-12-10,Jueves,Plaza Vea,Frutas y Verduras,307,40,13.0,11.5,174,10.8,0,203,2
+2026-12-10,Jueves,Plaza Vea,Licores,1540,930,60.4,15.9,9,18.1,0,930,9
+2026-12-10,Jueves,Plaza Vea,Limpieza,1159,269,23.2,16.4,4,8.9,0,272,13
+2026-12-10,Jueves,Plaza Vea,Lácteos y Huevos,475,170,35.8,10.2,3,9.4,0,173,5
+2026-12-10,Jueves,Plaza Vea,Mascotas,474,241,50.8,18.4,91,11.3,0,295,0
+2026-12-10,Jueves,Plaza Vea,Panadería,704,225,32.0,17.8,9,14.4,0,229,11
+2026-12-10,Jueves,Plaza Vea,Todas,11833,4340,36.7,16.5,448,18.0,0,4600,220
+2026-12-10,Jueves,Tottus,Abarrotes,1334,323,24.2,15.1,28,21.7,5,334,80
+2026-12-10,Jueves,Tottus,Bebidas,714,164,23.0,14.0,4,17.0,65,219,41
+2026-12-10,Jueves,Tottus,Bebés,706,71,10.1,14.2,4,26.8,24,86,16
+2026-12-10,Jueves,Tottus,"Carnes, Aves y Pescados",569,115,20.2,13.4,73,19.7,0,174,20
+2026-12-10,Jueves,Tottus,Comidas Preparadas,269,73,27.1,21.6,4,7.2,0,76,46
+2026-12-10,Jueves,Tottus,Congelados,445,57,12.8,17.6,6,25.2,8,67,11
+2026-12-10,Jueves,Tottus,Cuidado Personal,1891,220,11.6,13.4,3,17.5,187,388,86
+2026-12-10,Jueves,Tottus,Desayunos,1660,349,21.0,16.1,14,22.5,29,376,126
+2026-12-10,Jueves,Tottus,Embutidos y Quesos,488,126,25.8,23.3,2,6.7,0,128,32
+2026-12-10,Jueves,Tottus,Frutas y Verduras,562,36,6.4,15.4,0,0.0,0,36,16
+2026-12-10,Jueves,Tottus,Licores,1484,609,41.0,17.0,408,20.5,46,670,172
+2026-12-10,Jueves,Tottus,Limpieza,1282,146,11.4,13.5,1,27.6,56,192,66
+2026-12-10,Jueves,Tottus,Lácteos y Huevos,967,292,30.2,17.0,10,27.3,32,325,80
+2026-12-10,Jueves,Tottus,Mascotas,691,104,15.1,16.0,0,0.0,17,118,24
+2026-12-10,Jueves,Tottus,Panadería,85,10,11.8,25.0,8,30.0,0,10,8
+2026-12-10,Jueves,Tottus,Snacks y Dulces,1771,281,15.9,18.2,38,23.3,67,341,95
+2026-12-10,Jueves,Tottus,Todas,14918,2976,19.9,16.4,603,20.9,536,3540,919
