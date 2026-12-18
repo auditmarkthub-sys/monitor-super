@@ -391,3 +391,52 @@ fecha,dia_semana,super,categoria,productos,en_oferta,pct_oferta,dscto_prom,con_t
 2026-12-17,Jueves,Tottus,Panadería,86,10,11.6,25.0,8,30.0,46,56,8
 2026-12-17,Jueves,Tottus,Snacks y Dulces,1757,389,22.1,18.2,30,21.7,108,435,62
 2026-12-17,Jueves,Tottus,Todas,15198,4228,27.8,15.6,671,22.1,1183,4968,1161
+2026-12-18,Viernes,Metro,Abarrotes,3010,724,24.1,19.6,0,0.0,0,724,4
+2026-12-18,Viernes,Metro,Bebidas,654,132,20.2,15.2,0,0.0,0,132,2
+2026-12-18,Viernes,Metro,Bebés,606,207,34.2,30.1,0,0.0,0,207,13
+2026-12-18,Viernes,Metro,"Carnes, Aves y Pescados",588,117,19.9,12.7,0,0.0,0,117,57
+2026-12-18,Viernes,Metro,Comidas Preparadas,213,24,11.3,12.8,0,0.0,0,24,1
+2026-12-18,Viernes,Metro,Congelados,329,107,32.5,17.0,0,0.0,0,107,0
+2026-12-18,Viernes,Metro,Cuidado Personal,2177,960,44.1,15.9,0,0.0,0,960,37
+2026-12-18,Viernes,Metro,Desayunos,1207,301,24.9,18.4,0,0.0,0,301,6
+2026-12-18,Viernes,Metro,Embutidos y Quesos,440,112,25.5,15.7,0,0.0,0,112,19
+2026-12-18,Viernes,Metro,Frutas y Verduras,570,47,8.2,25.1,0,0.0,0,47,13
+2026-12-18,Viernes,Metro,Licores,1358,815,60.0,18.6,0,0.0,0,815,13
+2026-12-18,Viernes,Metro,Limpieza,1179,268,22.7,16.6,0,0.0,0,268,21
+2026-12-18,Viernes,Metro,Lácteos y Huevos,835,220,26.3,14.3,0,0.0,0,220,5
+2026-12-18,Viernes,Metro,Mascotas,978,552,56.4,28.6,0,0.0,0,552,6
+2026-12-18,Viernes,Metro,Panadería,501,36,7.2,14.2,0,0.0,0,36,0
+2026-12-18,Viernes,Metro,Todas,14645,4622,31.6,19.2,0,0.0,0,4622,197
+2026-12-18,Viernes,Plaza Vea,Abarrotes,2301,877,38.1,15.0,153,13.8,0,935,396
+2026-12-18,Viernes,Plaza Vea,Bebidas,355,133,37.5,9.5,44,7.9,0,154,66
+2026-12-18,Viernes,Plaza Vea,Bebés,843,536,63.6,23.4,118,48.3,0,560,100
+2026-12-18,Viernes,Plaza Vea,"Carnes, Aves y Pescados",276,84,30.4,11.9,6,25.2,0,86,53
+2026-12-18,Viernes,Plaza Vea,Comidas Preparadas,184,40,21.7,11.2,9,12.2,0,48,1
+2026-12-18,Viernes,Plaza Vea,Congelados,223,101,45.3,15.0,6,23.3,0,101,56
+2026-12-18,Viernes,Plaza Vea,Cuidado Personal,1838,924,50.3,11.9,7,21.9,0,924,617
+2026-12-18,Viernes,Plaza Vea,Desayunos,764,357,46.7,15.9,84,18.9,0,388,165
+2026-12-18,Viernes,Plaza Vea,Embutidos y Quesos,485,269,55.5,18.6,0,0.0,0,269,70
+2026-12-18,Viernes,Plaza Vea,Frutas y Verduras,319,42,13.2,15.0,0,0.0,0,42,21
+2026-12-18,Viernes,Plaza Vea,Licores,1540,996,64.7,16.1,153,16.5,0,1025,77
+2026-12-18,Viernes,Plaza Vea,Limpieza,1168,376,32.2,13.5,1,13.2,0,376,254
+2026-12-18,Viernes,Plaza Vea,Lácteos y Huevos,487,272,55.9,10.0,26,9.1,0,278,125
+2026-12-18,Viernes,Plaza Vea,Mascotas,481,251,52.2,18.1,178,21.1,0,328,0
+2026-12-18,Viernes,Plaza Vea,Panadería,738,257,34.8,17.1,39,32.3,0,259,77
+2026-12-18,Viernes,Plaza Vea,Todas,12002,5515,46.0,15.4,824,21.9,0,5773,2078
+2026-12-18,Viernes,Tottus,Abarrotes,1294,299,23.1,16.1,17,23.6,27,323,78
+2026-12-18,Viernes,Tottus,Bebidas,715,165,23.1,13.3,1,6.7,78,230,21
+2026-12-18,Viernes,Tottus,Bebés,769,96,12.5,13.4,3,26.4,9,97,12
+2026-12-18,Viernes,Tottus,"Carnes, Aves y Pescados",614,131,21.3,14.9,90,19.9,0,203,13
+2026-12-18,Viernes,Tottus,Comidas Preparadas,254,67,26.4,19.0,52,23.7,0,70,2
+2026-12-18,Viernes,Tottus,Congelados,432,80,18.5,17.8,6,23.9,9,84,5
+2026-12-18,Viernes,Tottus,Cuidado Personal,1930,495,25.6,14.9,0,0.0,128,605,137
+2026-12-18,Viernes,Tottus,Desayunos,1820,445,24.5,17.6,79,25.2,60,519,140
+2026-12-18,Viernes,Tottus,Embutidos y Quesos,451,112,24.8,23.0,1,6.7,0,113,15
+2026-12-18,Viernes,Tottus,Frutas y Verduras,588,84,14.3,30.9,0,0.0,0,84,27
+2026-12-18,Viernes,Tottus,Licores,1530,712,46.5,18.1,438,21.8,47,756,146
+2026-12-18,Viernes,Tottus,Limpieza,1379,245,17.8,13.5,0,0.0,30,265,62
+2026-12-18,Viernes,Tottus,Lácteos y Huevos,957,324,33.9,17.7,8,17.3,40,358,43
+2026-12-18,Viernes,Tottus,Mascotas,644,138,21.4,15.3,0,0.0,17,154,33
+2026-12-18,Viernes,Tottus,Panadería,84,10,11.9,25.0,8,30.0,48,58,0
+2026-12-18,Viernes,Tottus,Snacks y Dulces,1676,301,18.0,20.4,27,26.5,78,373,52
+2026-12-18,Viernes,Tottus,Todas,15137,3704,24.5,17.2,730,22.3,571,4292,786
