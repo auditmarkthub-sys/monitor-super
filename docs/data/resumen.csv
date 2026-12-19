@@ -440,3 +440,52 @@ fecha,dia_semana,super,categoria,productos,en_oferta,pct_oferta,dscto_prom,con_t
 2026-12-18,Viernes,Tottus,Panadería,84,10,11.9,25.0,8,30.0,48,58,0
 2026-12-18,Viernes,Tottus,Snacks y Dulces,1676,301,18.0,20.4,27,26.5,78,373,52
 2026-12-18,Viernes,Tottus,Todas,15137,3704,24.5,17.2,730,22.3,571,4292,786
+2026-12-19,Sábado,Metro,Abarrotes,3009,724,24.1,19.6,0,0.0,0,724,0
+2026-12-19,Sábado,Metro,Bebidas,654,132,20.2,15.2,0,0.0,0,132,0
+2026-12-19,Sábado,Metro,Bebés,606,206,34.0,28.8,0,0.0,0,206,0
+2026-12-19,Sábado,Metro,"Carnes, Aves y Pescados",589,117,19.9,12.5,0,0.0,0,117,10
+2026-12-19,Sábado,Metro,Comidas Preparadas,216,24,11.1,12.8,0,0.0,0,24,0
+2026-12-19,Sábado,Metro,Congelados,328,107,32.6,17.0,0,0.0,0,107,0
+2026-12-19,Sábado,Metro,Cuidado Personal,2174,959,44.1,16.0,0,0.0,0,959,2
+2026-12-19,Sábado,Metro,Desayunos,1212,303,25.0,18.4,0,0.0,0,303,2
+2026-12-19,Sábado,Metro,Embutidos y Quesos,449,125,27.8,16.4,0,0.0,0,125,13
+2026-12-19,Sábado,Metro,Frutas y Verduras,566,64,11.3,21.1,0,0.0,0,64,39
+2026-12-19,Sábado,Metro,Licores,1358,693,51.0,18.2,0,0.0,0,693,20
+2026-12-19,Sábado,Metro,Limpieza,1178,268,22.8,16.6,0,0.0,0,268,0
+2026-12-19,Sábado,Metro,Lácteos y Huevos,836,226,27.0,14.6,0,0.0,0,226,6
+2026-12-19,Sábado,Metro,Mascotas,978,552,56.4,28.6,0,0.0,0,552,0
+2026-12-19,Sábado,Metro,Panadería,509,39,7.7,13.3,0,0.0,0,39,6
+2026-12-19,Sábado,Metro,Todas,14662,4539,31.0,19.1,0,0.0,0,4539,98
+2026-12-19,Sábado,Plaza Vea,Abarrotes,2297,872,38.0,15.0,152,13.8,0,930,4
+2026-12-19,Sábado,Plaza Vea,Bebidas,362,131,36.2,9.8,43,8.3,0,151,6
+2026-12-19,Sábado,Plaza Vea,Bebés,844,537,63.6,23.3,119,47.9,0,561,1
+2026-12-19,Sábado,Plaza Vea,"Carnes, Aves y Pescados",280,93,33.2,11.4,6,25.2,0,95,9
+2026-12-19,Sábado,Plaza Vea,Comidas Preparadas,184,40,21.7,11.2,9,12.2,0,48,0
+2026-12-19,Sábado,Plaza Vea,Congelados,224,102,45.5,15.0,6,23.3,0,102,1
+2026-12-19,Sábado,Plaza Vea,Cuidado Personal,1839,927,50.4,11.9,7,21.9,0,927,5
+2026-12-19,Sábado,Plaza Vea,Desayunos,767,359,46.8,15.9,85,18.7,0,390,2
+2026-12-19,Sábado,Plaza Vea,Embutidos y Quesos,483,268,55.5,18.6,0,0.0,0,268,0
+2026-12-19,Sábado,Plaza Vea,Frutas y Verduras,318,42,13.2,16.8,0,0.0,0,42,0
+2026-12-19,Sábado,Plaza Vea,Licores,1554,1018,65.5,16.2,159,16.2,0,1051,23
+2026-12-19,Sábado,Plaza Vea,Limpieza,1166,376,32.2,13.5,1,13.2,0,376,1
+2026-12-19,Sábado,Plaza Vea,Lácteos y Huevos,484,271,56.0,10.0,26,9.1,0,277,0
+2026-12-19,Sábado,Plaza Vea,Mascotas,486,253,52.1,18.2,179,21.3,0,331,2
+2026-12-19,Sábado,Plaza Vea,Panadería,738,257,34.8,17.1,39,32.3,0,259,1
+2026-12-19,Sábado,Plaza Vea,Todas,12026,5546,46.1,15.4,831,21.9,0,5808,55
+2026-12-19,Sábado,Tottus,Abarrotes,1270,382,30.1,14.7,27,23.3,29,409,152
+2026-12-19,Sábado,Tottus,Bebidas,752,182,24.2,11.6,1,6.7,86,253,48
+2026-12-19,Sábado,Tottus,Bebés,726,178,24.5,10.2,3,26.4,9,178,93
+2026-12-19,Sábado,Tottus,"Carnes, Aves y Pescados",588,126,21.4,14.4,74,15.6,0,157,26
+2026-12-19,Sábado,Tottus,Comidas Preparadas,248,77,31.0,18.4,59,25.0,2,79,12
+2026-12-19,Sábado,Tottus,Congelados,424,86,20.3,18.0,0,0.0,8,89,13
+2026-12-19,Sábado,Tottus,Cuidado Personal,1964,669,34.1,12.9,32,21.3,139,771,315
+2026-12-19,Sábado,Tottus,Desayunos,1699,525,30.9,17.4,72,25.8,97,603,206
+2026-12-19,Sábado,Tottus,Embutidos y Quesos,485,141,29.1,22.0,2,13.4,0,141,43
+2026-12-19,Sábado,Tottus,Frutas y Verduras,617,69,11.2,14.5,6,13.1,0,72,12
+2026-12-19,Sábado,Tottus,Licores,1552,713,45.9,18.6,439,21.9,550,972,195
+2026-12-19,Sábado,Tottus,Limpieza,1355,335,24.7,12.1,13,15.1,29,344,136
+2026-12-19,Sábado,Tottus,Lácteos y Huevos,1003,403,40.2,16.9,25,22.3,37,433,122
+2026-12-19,Sábado,Tottus,Mascotas,710,140,19.7,15.6,0,0.0,28,165,40
+2026-12-19,Sábado,Tottus,Panadería,87,10,11.5,25.0,8,30.0,47,57,0
+2026-12-19,Sábado,Tottus,Snacks y Dulces,1710,395,23.1,18.8,37,25.1,139,473,159
+2026-12-19,Sábado,Tottus,Todas,15190,4431,29.2,15.8,798,21.9,1200,5196,1572
