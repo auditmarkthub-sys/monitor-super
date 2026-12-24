@@ -1,38 +1,38 @@
 {
  "supers": {
   "Plaza Vea": {
-   "ok": false,
-   "error": "Plaza Vea: no respondió /api/catalog_system/pub/products/search",
-   "productos": 11822,
-   "con_rebaja": 5647,
-   "consultas": 384,
-   "segundos": 310,
-   "ultimo_intento": "2026-12-23T12:57-05:00",
-   "ultima_fecha_ok": "2026-12-22"
+   "ok": true,
+   "error": "",
+   "productos": 11752,
+   "con_rebaja": 5696,
+   "consultas": 390,
+   "segundos": 407,
+   "ultimo_intento": "2026-12-24T12:49-05:00",
+   "ultima_fecha_ok": "2026-12-24"
   },
   "Metro": {
-   "ok": false,
-   "error": "Metro: no respondió /api/catalog_system/pub/products/search",
-   "productos": 14585,
-   "con_rebaja": 4388,
-   "consultas": 408,
-   "segundos": 304,
-   "ultimo_intento": "2026-12-23T12:57-05:00",
-   "ultima_fecha_ok": "2026-12-22"
+   "ok": true,
+   "error": "",
+   "productos": 14533,
+   "con_rebaja": 4365,
+   "consultas": 414,
+   "segundos": 417,
+   "ultimo_intento": "2026-12-24T12:49-05:00",
+   "ultima_fecha_ok": "2026-12-24"
   },
   "Tottus": {
    "ok": true,
    "error": "",
-   "productos": 15454,
-   "con_rebaja": 5117,
-   "consultas": 476,
-   "segundos": 427,
-   "ultimo_intento": "2026-12-23T12:57-05:00",
-   "ultima_fecha_ok": "2026-12-23"
+   "productos": 15430,
+   "con_rebaja": 5146,
+   "consultas": 477,
+   "segundos": 478,
+   "ultimo_intento": "2026-12-24T12:49-05:00",
+   "ultima_fecha_ok": "2026-12-24"
   }
  },
- "ultima_fecha": "2026-12-23",
- "actualizado": "2026-12-23T12:57-05:00",
+ "ultima_fecha": "2026-12-24",
+ "actualizado": "2026-12-24T12:49-05:00",
  "fechas_ofertas": [
   "2026-12-09",
   "2026-12-10",
@@ -47,7 +47,8 @@
   "2026-12-20",
   "2026-12-21",
   "2026-12-22",
-  "2026-12-23"
+  "2026-12-23",
+  "2026-12-24"
  ],
  "meses_historial": [
   "2026-12"
